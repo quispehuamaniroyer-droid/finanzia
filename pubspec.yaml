@@ -1,0 +1,25 @@
+name: finanzia
+description: FinanzIA - Control de gastos personales y presupuestos con asistente de IA.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  http: ^1.2.2
+  fl_chart: ^0.69.0
+  shared_preferences: ^2.3.2
+  intl: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
